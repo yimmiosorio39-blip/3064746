@@ -58,4 +58,16 @@ console.log(`la division de los datos:
     ${numero1} / ${numero2} es: ${resultadoDivision}`);
 }
 
+ function fnCalculaRiderD()
+{
+let numero1 = document.querySelector("#txNum1").value;
+let numero2 = document.querySelector("#txNum2").value;
+
+let resultadoDivision = parseInt(numero1) / parseInt(numero2);
+console.log("la division de los datos",
+numero1, "/", numero2, "es:", resultadoDivision);
+
+console.log(`la division de los datos:
+    ${numero1} / ${numero2} es: ${resultadoDivision}`);
+}
 
